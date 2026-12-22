@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80">
+  <line x1="42" y1="8" x2="42" y2="72" stroke="#8f8f8f" stroke-width="2" stroke-dasharray="4 3"/>
+  <g stroke="#3b6ea5" stroke-width="3" stroke-linecap="round">
+    <line x1="14" y1="16" x2="52" y2="16"/>
+    <line x1="30" y1="30" x2="70" y2="30"/>
+    <line x1="22" y1="44" x2="58" y2="44"/>
+  </g>
+  <g fill="#3b6ea5">
+    <rect x="29" y="12" width="8" height="8"/>
+    <rect x="46" y="26" width="8" height="8"/>
+    <rect x="36" y="40" width="8" height="8"/>
+  </g>
+  <polygon points="36,62 47,55 58,62 47,69" fill="#d9822b"/>
+</svg>

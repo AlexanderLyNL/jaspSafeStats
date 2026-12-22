@@ -1,20 +1,25 @@
 Package: jaspSafeStats
 Type: Package
-Title: safestats Module for JASP
-Version: 0.1.0
-Date: 2026-02-16
-Author: Alexander Ly, Sebastian Arias, Sebastian Arnold, Stephan Bongers, Michele Meziu, Angel Reyero Lobo, Dante de Roos, Yongqi Wang, Peter Grunwald
-Website: https://github.com/alexanderlynl/safestats/
+Title: Safe Anytime-Valid Inference Module for JASP
+Version: 0.5.0
+Date: 2026-12-23
+Author: Alexander Ly, Sebastian Arias, Sebastian Arnold, Udo Boehm, Stephan Bongers, Michele Meziu, Angel Reyero Lobo, Dante de Roos, Meike Snijder-Steinhilber, Yongqi Wang, Peter Grunwald
+Website: https://github.com/AlexanderLyNL/jaspSafeStats/
 Maintainer: Alexander Ly <a.ly@cwi.nl>
-Description: Safe enytime-valid inference with e-values
-License: GPL (>= 2)
+Description: Design (preregister) and run safe anytime-valid tests with e-values, based on the R package safestats.
+License: GPL (>= 3)
 Encoding: UTF-8
 Imports:
   ggplot2,
+  graphics,
+  grDevices,
   jaspBase,
-  jaspGraphs
+  jaspGraphs,
+  safestats
+Suggests:
+  testthat
 Remotes:
-  AlexanderLyNL/safestats@futility88,
+  AlexanderLyNL/safestats@meta,
   jasp-stats/jaspBase,
   jasp-stats/jaspGraphs
 RoxygenNote: 7.3.3
