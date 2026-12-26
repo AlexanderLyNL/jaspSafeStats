@@ -47,7 +47,7 @@ Group
 		{
 			id: scenarioSampleSize
 			value: "sampleSize"; label: qsTr("Sample size"); checked: true
-            info: qsTr("Given the minimal effect size and the power, the sample size to plan for is computed. Without power only the E-variables are defined.")
+			info: qsTr("Given the minimal effect size and the power, the sample size to plan for is computed. Without power only the e-variable is defined.")
 		}
 		RadioButton
 		{
@@ -59,7 +59,7 @@ Group
 		{
 			id: scenarioEffectSize
 			value: "effectSize"; label: qsTr("Minimal effect size")
-            info: qsTr("Given the planned sample size and the power, the smallest effect size that can be detected is computed. Without power only the E-variables are defined.")
+			info: qsTr("Given the planned sample size and the power, the smallest effect size that can be detected is computed. Without power only the e-variable is defined.")
 		}
 	}
 
@@ -77,7 +77,7 @@ Group
 		{
 			name: "powerSpecified"
 			label: qsTr("Power")
-            info: qsTr("The chance to reject the null hypothesis if the effect equals the minimal effect size. Uncheck to define the E-variables without planning.")
+			info: qsTr("The chance to reject the null hypothesis if the effect equals the minimal effect size. Uncheck to define the e-variable without planning.")
 			checked: true
 			childrenOnSameRow: true
 			enabled: !scenarioPower.checked
@@ -116,7 +116,7 @@ Group
 		{
 			name: "alpha"
 			label: qsTr("Type I error α")
-            info: qsTr("The null hypothesis is rejected as soon as the e-value crosses 1/α. This holds at any moment, however often the data are looked at.")
+			info: qsTr("The null hypothesis is rejected as soon as the e-value is at least 1/α. This holds at any moment, however often the data are looked at.")
 			defaultValue: 0.05; min: 0.0001; max: 0.5; decimals: 4
 		}
 		CheckBox
@@ -130,7 +130,7 @@ Group
 			{
 				name: "alphaRelevance"
 				label: qsTr("α relevance")
-                info: qsTr("The effect is declared smaller than relevant as soon as the e-relevance value dips below this value.")
+				info: qsTr("The effect is declared smaller than relevant as soon as the e-relevance value is at most this value.")
 				defaultValue: 0.05; min: 0.0001; max: 0.5; decimals: 4
 			}
 		}

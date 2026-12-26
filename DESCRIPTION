@@ -1,7 +1,7 @@
 Package: jaspSafeStats
 Type: Package
 Title: Safe Anytime-Valid Inference Module for JASP
-Version: 0.5.0
+Version: 0.5.1
 Date: 2026-12-23
 Author: Alexander Ly, Sebastian Arias, Sebastian Arnold, Udo Boehm, Stephan Bongers, Michele Meziu, Angel Reyero Lobo, Dante de Roos, Meike Snijder-Steinhilber, Yongqi Wang, Peter Grunwald
 Website: https://github.com/AlexanderLyNL/jaspSafeStats/

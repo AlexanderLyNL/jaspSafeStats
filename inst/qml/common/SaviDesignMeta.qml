@@ -34,7 +34,7 @@ Group
 	property string effectSizeLabel: qsTr("Minimal effect size δ")
 	property string effectSizeInfo: qsTr("The smallest standardised effect size that is of interest.")
 	property double effectSizeMax: 10
-    property double alphaMetaDefault: 0.000125
+  property double alphaMetaDefault: 0.000125
 	property bool hasAlternative: true
 
 	Group
@@ -72,7 +72,7 @@ Group
 		{
 			name: "relevanceTest"
 			label: qsTr("Relevance test, with α")
-            info: qsTr("Also tests whether the effect is smaller than the minimal effect size. Not yet available for the analysis of (co)variance.")
+			info: qsTr("Also tests whether the effect is smaller than the minimal effect size. Not yet available for the analysis of (co)variance.")
 			checked: true
 			childrenOnSameRow: true
 			DoubleField { name: "alphaRelevance"; defaultValue: 0.05; min: 0.0001; max: 0.5; decimals: 4 }
@@ -87,14 +87,14 @@ Group
 		{
 			name: "alphaMeta"
 			label: qsTr("Type I error α")
-            info: qsTr("The global null hypothesis is rejected as soon as the meta e-value is at least 1/α. This holds at any moment, however often studies or participants are added.")
+			info: qsTr("The global null hypothesis is rejected as soon as the meta e-value is at least 1/α. This holds at any moment, however often studies or participants are added.")
 			defaultValue: alphaMetaDefault; min: 0.000001; max: 0.5; decimals: 6
 		}
 		DoubleField
 		{
 			name: "alphaRelevanceMeta"
 			label: qsTr("Relevance α")
-            info: qsTr("The effect is declared smaller than relevant as soon as the meta e-relevance dips below this value.")
+			info: qsTr("The effect is declared smaller than relevant as soon as the meta e-relevance dips below this value.")
 			defaultValue: alphaMetaDefault; min: 0.000001; max: 0.5; decimals: 6
 		}
 	}

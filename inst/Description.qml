@@ -8,7 +8,7 @@ Description
 	description	: qsTr("Design and run safe anytime-valid tests with e-values")
 	version		: "0.5"
     author		: "Alexander Ly, Sebastian Arias, Sebastian Arnold, Udo Boehm, Stephan Bongers, Michele Meziu, Angel Reyero Lobo, Dante de Roos, Meike Snijder-Steinhilber, Yongqi Wang, Peter Grunwald"
-	maintainer	: "Alexander Ly <a.ly@cwi.nl>"
+	maintainer	: "Alexander Ly <alexander.ly.nl@gmail.com>"
 	website		: "https://github.com/AlexanderLyNL/jaspSafeStats/"
     license		: "GPL (>= 3)"
 	icon		: "analysis-classical-ttest.svg"

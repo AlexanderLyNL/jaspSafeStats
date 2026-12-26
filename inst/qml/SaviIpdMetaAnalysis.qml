@@ -70,8 +70,8 @@ Form
 			name: "minimalEffectSizeRule"
 			title: qsTr("With more than two groups, the minimal effect size holds for")
 			info: qsTr("Only used for the analysis of (co)variance, see the help file of designSaviAnova in safestats.")
-			RadioButton { value: "oneGroup"; label: qsTr("One group that differs from the others"); checked: true }
-			RadioButton { value: "leastFavourable"; label: qsTr("Any two groups (least favourable)") }
+			RadioButton { value: "worstCase"; label: qsTr("Any two groups (worst case)"); checked: true }
+			RadioButton { value: "oneGroup"; label: qsTr("One group that differs from the others") }
 		}
 	}
 

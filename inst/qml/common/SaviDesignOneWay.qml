@@ -43,7 +43,7 @@ Group
 		{
 			name: "alpha"
 			label: qsTr("Type I error α")
-            info: qsTr("The null hypothesis that all (adjusted) group means are equal is rejected as soon as the e-value crosses least 1/α. This holds at any moment, however often the data are looked at.")
+			info: qsTr("The null hypothesis that all (adjusted) group means are equal is rejected as soon as the e-value is at least 1/α. This holds at any moment, however often the data are looked at.")
 			defaultValue: 0.05; min: 0.0001; max: 0.5; decimals: 4
 		}
 		CheckBox
@@ -61,8 +61,8 @@ Group
 		name: "minimalEffectSizeRule"
 		title: qsTr("The minimal effect size holds for")
 		info: qsTr("How the minimal effect size of several groups is turned into the parameter of the test, see the help file of designSaviAnova in safestats.")
-		RadioButton { value: "oneGroup"; label: qsTr("One group that differs from the others"); checked: true; info: qsTr("The test is made for one group of which the mean differs by δ from the means of the other groups.") }
-		RadioButton { value: "leastFavourable"; label: qsTr("Any two groups (least favourable)"); info: qsTr("The test is made for the least favourable means in which two groups differ by δ.") }
+		RadioButton { value: "worstCase"; label: qsTr("Any two groups (worst case)"); checked: true; info: qsTr("The test is made for the worst-case means in which two groups differ by δ.") }
+		RadioButton { value: "oneGroup"; label: qsTr("One group that differs from the others"); info: qsTr("The test is made for one group of which the mean differs by δ from the means of the other groups.") }
 	}
 
 	Group
